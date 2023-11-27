@@ -30,6 +30,15 @@ Users can also remove a selected movie
 
 <img width="960" alt="ss6" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/6bf27e50-18ca-4d21-844b-558303ff6f65">
 
+Users can click on watch trailer to help them decide better
+
+<img width="960" alt="ss8" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/94a63b42-be29-4d13-8c80-705f32cd6057">
+
+It opens the youtube link for that trailer
+
+<img width="960" alt="ss9" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/e522f5e6-7d9f-4d9f-a42b-0c50d6080211">
+
+
 5. History of recommended movies
 Users can click on view history to see the movies previously recommended to them
 

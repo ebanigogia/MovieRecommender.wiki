@@ -7,9 +7,10 @@ Now we give users the option to register and log in to the movie recommender
 
 <img width="960" alt="ss1" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/c094042f-0038-4d20-bbe8-addc36ac7127">
 
+<br>
 
 2. Register Page
-New users have to register first by choosing a username and password or they can go to the login page if they already have an account````
+New users have to register first by choosing a username and password or they can go to the login page if they already have an account
 
 <img width="960" alt="ss2" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/9fbbe296-1cda-4ce2-aecb-9bb9b4c2334e">
 

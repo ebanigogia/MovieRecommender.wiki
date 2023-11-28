@@ -5,7 +5,8 @@ The newly added features are:
 1. Enhanced UI
 Now we give users the option to register and log in to the movie recommender
 
-<img width="960" alt="ss1" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/2bdfcb49-bc5d-4b40-81f6-84f5e048254b">
+<img width="960" alt="ss1" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/c094042f-0038-4d20-bbe8-addc36ac7127">
+
 
 2. Register Page
 New users have to register first by choosing a username and password or they can go to the login page if they already have an account````

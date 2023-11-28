@@ -15,7 +15,9 @@ New users have to register first by choosing a username and password or they can
 <br><br>
 
 <img width="960" alt="ss2" src="https://github.com/ebanigogia/MovieRecommender/assets/143622818/9fbbe296-1cda-4ce2-aecb-9bb9b4c2334e">
+
 <br><br>
+
 3. Login Page
 After registration, users have to log in to their accounts
 
